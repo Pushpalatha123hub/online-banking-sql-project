@@ -1,0 +1,5 @@
+CREATE DATABASE BankingDB;
+GO
+
+USE BankingDB;
+GO
